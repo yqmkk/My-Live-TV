@@ -105,12 +105,14 @@ https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV03.m3u8
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
 #EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://live.fanmingming.com/tv/云南卫视.png" group-title="🇨🇳中国高清",云南卫视
 https://p2.ioioz.com/xgplayer.php?id=https://hwapi.yntv.net/ew265l/z1z6s5.m3u8
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://live.fanmingming.com/tv/四川卫视.png" group-title="🇨🇳中国高清",四川卫视
+https://piccpndks.v.kcdnvip.com/audio/sichuan_2/index.m3u8
 #EXTINF:-1 tvg-name="民视新闻" tvg-logo="https://live.fanmingming.com/tv/民视新闻.png" group-title="🇨🇳中国高清",民视新闻
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
 #EXTINF:-1 tvg-name="浙江新闻" tvg-logo="https://live.fanmingming.com/tv/浙江新闻.png" group-title="🇨🇳中国高清",浙江新闻
 https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://live.fanmingming.com/tv/重庆卫视.png" group-title="🇨🇳中国高清",重庆卫视
-https://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202612050305/app_2/_definst_/ls_2.stream/chunklist.m3u8
+https://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202612051300/app_2/_definst_/ls_2.stream/chunklist.m3u8
 #EXTINF:-1 tvg-name="4FUNTV" tvg-logo="https://live.fanmingming.com/tv/4FUNTV.png" group-title="🇯🇵日本精选",4FUNTV
 https://stream.4fun.tv:8888/hls/4f.m3u8
 #EXTINF:-1 tvg-name="8NTV" tvg-logo="https://live.fanmingming.com/tv/8NTV.png" group-title="🇯🇵日本精选",8NTV
@@ -185,8 +187,6 @@ https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
 https://dethich.pw/lamdong2/index.m3u8
 #EXTINF:-1 tvg-name="BRIANTV" tvg-logo="https://live.fanmingming.com/tv/BRIANTV.png" group-title="🇯🇵日本精选",BRIANTV
 https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="BST" tvg-logo="https://live.fanmingming.com/tv/BST.png" group-title="🇯🇵日本精选",BST
-http://bst.bratsk.ru/hls/bst2/index.m3u8
 #EXTINF:-1 tvg-name="BSTV" tvg-logo="https://live.fanmingming.com/tv/BSTV.png" group-title="🇯🇵日本精选",BSTV
 https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-name="BTNTV" tvg-logo="https://live.fanmingming.com/tv/BTNTV.png" group-title="🇯🇵日本精选",BTNTV
@@ -293,6 +293,8 @@ https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGN
 https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8
 #EXTINF:-1 tvg-name="CHOSENTVENGLISH" tvg-logo="https://live.fanmingming.com/tv/CHOSENTVENGLISH.png" group-title="🇯🇵日本精选",CHOSENTVENGLISH
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_024/Stream/playlist.m3u8
+#EXTINF:-1 tvg-name="CITYEDENTV" tvg-logo="https://live.fanmingming.com/tv/CITYEDENTV.png" group-title="🇯🇵日本精选",CITYEDENTV
+https://cityeden.catcast.tv/content/34246/index.m3u8
 #EXTINF:-1 tvg-name="CLAROVISIONTV" tvg-logo="https://live.fanmingming.com/tv/CLAROVISIONTV.png" group-title="🇯🇵日本精选",CLAROVISIONTV
 https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8
 #EXTINF:-1 tvg-name="CODEFASHIONTV" tvg-logo="https://live.fanmingming.com/tv/CODEFASHIONTV.png" group-title="🇯🇵日本精选",CODEFASHIONTV
@@ -324,7 +326,7 @@ https://live.divyadarshantv.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-name="DUNGEONTV" tvg-logo="https://live.fanmingming.com/tv/DUNGEONTV.png" group-title="🇯🇵日本精选",DUNGEONTV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2226
 #EXTINF:-1 tvg-name="EBS" tvg-logo="https://live.fanmingming.com/tv/EBS.png" group-title="🇯🇵日本精选",EBS
-https://rpn.bozztv.com/ebstv/ebstv/index.m3u8
+https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 #EXTINF:-1 tvg-name="EBS" tvg-logo="https://live.fanmingming.com/tv/EBS.png" group-title="🇯🇵日本精选",EBS
 https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 #EXTINF:-1 tvg-name="EBS1" tvg-logo="https://live.fanmingming.com/tv/EBS1.png" group-title="🇯🇵日本精选",EBS1
@@ -423,6 +425,8 @@ https://live.jintv.org/medialive/jintv.m3u8
 https://vizioaaaa-johnnycarson-vizio-8fyqr.amagi.tv/playlist/vizioAAAA-johnnycarson-vizio/playlist.m3u8
 #EXTINF:-1 tvg-name="JORDANTV" tvg-logo="https://live.fanmingming.com/tv/JORDANTV.png" group-title="🇯🇵日本精选",JORDANTV
 https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8
+#EXTINF:-1 tvg-name="JTBSCLASSIC" tvg-logo="https://live.fanmingming.com/tv/JTBSCLASSIC.png" group-title="🇯🇵日本精选",JTBSCLASSIC
+https://jtbsclassic.dpdns.org/live.m3u8
 #EXTINF:-1 tvg-name="KAYHANTV" tvg-logo="https://live.fanmingming.com/tv/KAYHANTV.png" group-title="🇯🇵日本精选",KAYHANTV
 https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8
 #EXTINF:-1 tvg-name="KBSTV" tvg-logo="https://live.fanmingming.com/tv/KBSTV.png" group-title="🇯🇵日本精选",KBSTV
@@ -435,8 +439,6 @@ https://stream8.cinerama.uz/1448/playlist.m3u8
 http://ms7.mx-cd.net/tv/Omroep_de_Kempen.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="KERMANTV" tvg-logo="https://live.fanmingming.com/tv/KERMANTV.png" group-title="🇯🇵日本精选",KERMANTV
 https://ncdn.telewebion.ir/kerman/live/playlist.m3u8
-#EXTINF:-1 tvg-name="KFONTV" tvg-logo="https://live.fanmingming.com/tv/KFONTV.png" group-title="🇯🇵日本精选",KFONTV
-https://reflect-watchkfon-fontana.cablecast.tv/live-3/live/live.m3u8
 #EXTINF:-1 tvg-name="KHAVARANTV" tvg-logo="https://live.fanmingming.com/tv/KHAVARANTV.png" group-title="🇯🇵日本精选",KHAVARANTV
 https://ncdn.telewebion.ir/khavaran/live/playlist.m3u8
 #EXTINF:-1 tvg-name="KHOZESTANTV" tvg-logo="https://live.fanmingming.com/tv/KHOZESTANTV.png" group-title="🇯🇵日本精选",KHOZESTANTV
@@ -540,7 +542,7 @@ https://stream03.welocal.stream/stream/fhd-nbypassau_49171/ngrp:stream_all/index
 #EXTINF:-1 tvg-name="NTV" tvg-logo="https://live.fanmingming.com/tv/NTV.png" group-title="🇯🇵日本精选",NTV
 https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
 #EXTINF:-1 tvg-name="NTV" tvg-logo="https://live.fanmingming.com/tv/NTV.png" group-title="🇯🇵日本精选",NTV
-https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
+https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
 #EXTINF:-1 tvg-name="NTV1" tvg-logo="https://live.fanmingming.com/tv/NTV1.png" group-title="🇯🇵日本精选",NTV1
 https://cdn.ntv.ru/ntv1/playlist.m3u8
 #EXTINF:-1 tvg-name="NTV2" tvg-logo="https://live.fanmingming.com/tv/NTV2.png" group-title="🇯🇵日本精选",NTV2
@@ -553,8 +555,6 @@ https://cdn.ntv.ru/ntv7/playlist.m3u8
 https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
 #EXTINF:-1 tvg-name="NTVHIT" tvg-logo="https://live.fanmingming.com/tv/NTVHIT.png" group-title="🇯🇵日本精选",NTVHIT
 http://178.134.1.158:8081/ntvhit/index.m3u8
-#EXTINF:-1 tvg-name="NTVSLEDSTVIYEVELI" tvg-logo="https://live.fanmingming.com/tv/NTVSLEDSTVIYEVELI.png" group-title="🇯🇵日本精选",NTVSLEDSTVIYEVELI
-https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8
 #EXTINF:-1 tvg-name="NTVSTYLE" tvg-logo="https://live.fanmingming.com/tv/NTVSTYLE.png" group-title="🇯🇵日本精选",NTVSTYLE
 https://cdn.ntv.ru/th_style/playlist.m3u8
 #EXTINF:-1 tvg-name="NTVTELUGU" tvg-logo="https://live.fanmingming.com/tv/NTVTELUGU.png" group-title="🇯🇵日本精选",NTVTELUGU
@@ -679,8 +679,6 @@ https://watch.sardius.media/channels/Ea867F3e1F56B06/site_c5402f016A/live.m3u8
 https://watch.sardius.media/channels/Ea867F3e1F56B06/site_8D363D13Eb/live.m3u8
 #EXTINF:-1 tvg-name="SBNTVINTERNATIONAL" tvg-logo="https://live.fanmingming.com/tv/SBNTVINTERNATIONAL.png" group-title="🇯🇵日本精选",SBNTVINTERNATIONAL
 https://watch.sardius.media/channels/Ea867F3e1F56B06/site_09a4778E89/live.m3u8
-#EXTINF:-1 tvg-name="SBS6CLASSICS" tvg-logo="https://live.fanmingming.com/tv/SBS6CLASSICS.png" group-title="🇯🇵日本精选",SBS6CLASSICS
-https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8
 #EXTINF:-1 tvg-name="SCHLADMINGDACHSTEINTV" tvg-logo="https://live.fanmingming.com/tv/SCHLADMINGDACHSTEINTV.png" group-title="🇯🇵日本精选",SCHLADMINGDACHSTEINTV
 https://m317.video-stream-hosting.de/gzSoftware-live/_definst_/smil:livestream.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="SCIENTOLOGYNETWORKKSCNTV" tvg-logo="https://live.fanmingming.com/tv/SCIENTOLOGYNETWORKKSCNTV.png" group-title="🇯🇵日本精选",SCIENTOLOGYNETWORKKSCNTV
@@ -693,8 +691,6 @@ http://catchup.videoline.ru/shanson/index.m3u8
 https://cdnbarinas.tvzamora.com/showven/index.m3u8
 #EXTINF:-1 tvg-name="SHREESANATANTV" tvg-logo="https://live.fanmingming.com/tv/SHREESANATANTV.png" group-title="🇯🇵日本精选",SHREESANATANTV
 http://sanatan.valamtv.in/hls/shree/bhattji.m3u8
-#EXTINF:-1 tvg-name="SIVANTV" tvg-logo="https://live.fanmingming.com/tv/SIVANTV.png" group-title="🇯🇵日本精选",SIVANTV
-http://sivantv.livebox.co.in/sivantvhls/sivan.m3u8
 #EXTINF:-1 tvg-name="SPONGEBOBSCHWAMMKOPF" tvg-logo="https://live.fanmingming.com/tv/SPONGEBOBSCHWAMMKOPF.png" group-title="🇯🇵日本精选",SPONGEBOBSCHWAMMKOPF
 https://jmp2.uk/plu-5d00e8adaab96b5635b2a005.m3u8
 #EXTINF:-1 tvg-name="SPONGEBOBSQUAREPANTS" tvg-logo="https://live.fanmingming.com/tv/SPONGEBOBSQUAREPANTS.png" group-title="🇯🇵日本精选",SPONGEBOBSQUAREPANTS
@@ -705,6 +701,8 @@ https://stream.galaxyott.live/live/subintv/index.m3u8
 https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
 #EXTINF:-1 tvg-name="SUPERSCREENTV" tvg-logo="https://live.fanmingming.com/tv/SUPERSCREENTV.png" group-title="🇯🇵日本精选",SUPERSCREENTV
 https://video1.getstreamhosting.com:1936/8398/8398/playlist.m3u8
+#EXTINF:-1 tvg-name="SURIYANTV" tvg-logo="https://live.fanmingming.com/tv/SURIYANTV.png" group-title="🇯🇵日本精选",SURIYANTV
+https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8
 #EXTINF:-1 tvg-name="TABARESTANTV" tvg-logo="https://live.fanmingming.com/tv/TABARESTANTV.png" group-title="🇯🇵日本精选",TABARESTANTV
 https://ncdn.telewebion.ir/tabarestan/live/playlist.m3u8
 #EXTINF:-1 tvg-name="TAIWANTV" tvg-logo="https://live.fanmingming.com/tv/TAIWANTV.png" group-title="🇯🇵日本精选",TAIWANTV
@@ -723,6 +721,8 @@ https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
 https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-name="TEHRANTV" tvg-logo="https://live.fanmingming.com/tv/TEHRANTV.png" group-title="🇯🇵日本精选",TEHRANTV
 https://ncdn.telewebion.ir/tehran/live/playlist.m3u8
+#EXTINF:-1 tvg-name="TELEDAJABONTV" tvg-logo="https://live.fanmingming.com/tv/TELEDAJABONTV.png" group-title="🇯🇵日本精选",TELEDAJABONTV
+https://5790d294af2dc.streamlock.net/dajabon/dajabon/playlist.m3u8
 #EXTINF:-1 tvg-name="TELPINTVCANAL2" tvg-logo="https://live.fanmingming.com/tv/TELPINTVCANAL2.png" group-title="🇯🇵日本精选",TELPINTVCANAL2
 https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8
 #EXTINF:-1 tvg-name="THAINGUYENTV" tvg-logo="https://live.fanmingming.com/tv/THAINGUYENTV.png" group-title="🇯🇵日本精选",THAINGUYENTV
@@ -756,8 +756,6 @@ http://provedores.unsion.tv:8081/srt/1/playlist.m3u8
 #EXTINF:-1 tvg-name="VBSTV" tvg-logo="https://live.fanmingming.com/tv/VBSTV.png" group-title="🇯🇵日本精选",VBSTV
 https://tgn.bozztv.com/vbstvcdn/vbstv/ngrp:vbstv_all/playlist.m3u8
 #EXTINF:-1 tvg-name="VISIONTV" tvg-logo="https://live.fanmingming.com/tv/VISIONTV.png" group-title="🇯🇵日本精选",VISIONTV
-https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
-#EXTINF:-1 tvg-name="VISIONTV" tvg-logo="https://live.fanmingming.com/tv/VISIONTV.png" group-title="🇯🇵日本精选",VISIONTV
 https://5ff3d9babae13.streamlock.net/jwagpqxehu/jwagpqxehu/playlist.m3u8
 #EXTINF:-1 tvg-name="VITEBSK" tvg-logo="https://live.fanmingming.com/tv/VITEBSK.png" group-title="🇯🇵日本精选",VITEBSK
 https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8
@@ -773,8 +771,6 @@ https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
 https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8
 #EXTINF:-1 tvg-name="WIMNTV" tvg-logo="https://live.fanmingming.com/tv/WIMNTV.png" group-title="🇯🇵日本精选",WIMNTV
 https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8
-#EXTINF:-1 tvg-name="WISEHUMANTV" tvg-logo="https://live.fanmingming.com/tv/WISEHUMANTV.png" group-title="🇯🇵日本精选",WISEHUMANTV
-https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 #EXTINF:-1 tvg-name="WWONTVCHANNEL48" tvg-logo="https://live.fanmingming.com/tv/WWONTVCHANNEL48.png" group-title="🇯🇵日本精选",WWONTVCHANNEL48
 https://tv2.fastcast4u.com:3943/stream/play.m3u8
 #EXTINF:-1 tvg-name="ZONAVISIONTV" tvg-logo="https://live.fanmingming.com/tv/ZONAVISIONTV.png" group-title="🇯🇵日本精选",ZONAVISIONTV
@@ -822,9 +818,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a2
 #EXTINF:-1 tvg-name="MBCBRASILTV" tvg-logo="https://live.fanmingming.com/tv/MBCBRASILTV.png" group-title="🇰🇷韩国精选",MBCBRASILTV
 https://play.mbcbrasil.tv.br/playlist.m3u8
 #EXTINF:-1 tvg-name="MBCDRAMA" tvg-logo="https://live.fanmingming.com/tv/MBCDRAMA.png" group-title="🇰🇷韩国精选",MBCDRAMA
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
-#EXTINF:-1 tvg-name="MBCDRAMA" tvg-logo="https://live.fanmingming.com/tv/MBCDRAMA.png" group-title="🇰🇷韩国精选",MBCDRAMA
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
+#EXTINF:-1 tvg-name="MBCDRAMA" tvg-logo="https://live.fanmingming.com/tv/MBCDRAMA.png" group-title="🇰🇷韩国精选",MBCDRAMA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
 #EXTINF:-1 tvg-name="MBCFM" tvg-logo="https://live.fanmingming.com/tv/MBCFM.png" group-title="🇰🇷韩国精选",MBCFM
 https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
 #EXTINF:-1 tvg-name="MBCIRAQ" tvg-logo="https://live.fanmingming.com/tv/MBCIRAQ.png" group-title="🇰🇷韩国精选",MBCIRAQ
@@ -845,14 +841,10 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc4976
 https://cdn.pishow.tv/ott/live/1017/master.m3u8
 #EXTINF:-1 tvg-name="MNET" tvg-logo="https://live.fanmingming.com/tv/MNET.png" group-title="🇰🇷韩国精选",MNET
 http://ares.mnet.mk/hls/mnet.m3u8
-#EXTINF:-1 tvg-name="MNETINFO" tvg-logo="https://live.fanmingming.com/tv/MNETINFO.png" group-title="🇰🇷韩国精选",MNETINFO
-https://live.mnet.mk/hls/mnet-info.m3u8
 #EXTINF:-1 tvg-name="MNETKIDS" tvg-logo="https://live.fanmingming.com/tv/MNETKIDS.png" group-title="🇰🇷韩国精选",MNETKIDS
 http://ares.mnet.mk/hls/mnet-kids.m3u8
 #EXTINF:-1 tvg-name="MNETSPORT" tvg-logo="https://live.fanmingming.com/tv/MNETSPORT.png" group-title="🇰🇷韩国精选",MNETSPORT
 http://ares.mnet.mk/hls/mnet-sport.m3u8
-#EXTINF:-1 tvg-name="MRTVNEWS" tvg-logo="https://live.fanmingming.com/tv/MRTVNEWS.png" group-title="🇰🇷韩国精选",MRTVNEWS
-https://mrtvott.com/cache/MRTV-NEWS-HD/master.m3u8
 #EXTINF:-1 tvg-name="MRTVNRC" tvg-logo="https://live.fanmingming.com/tv/MRTVNRC.png" group-title="🇰🇷韩国精选",MRTVNRC
 https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8
 #EXTINF:-1 tvg-name="MUSLIMNETWORKTV" tvg-logo="https://live.fanmingming.com/tv/MUSLIMNETWORKTV.png" group-title="🇰🇷韩国精选",MUSLIMNETWORKTV
@@ -900,7 +892,7 @@ https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8
 #EXTINF:-1 tvg-name="TVN" tvg-logo="https://live.fanmingming.com/tv/TVN.png" group-title="🇰🇷韩国精选",TVN
 http://15.204.246.24:8080/TVNHD/index.m3u8
 #EXTINF:-1 tvg-name="TVN" tvg-logo="https://live.fanmingming.com/tv/TVN.png" group-title="🇰🇷韩国精选",TVN
-https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8
+http://91.226.96.110:5555/tvn/index.m3u8
 #EXTINF:-1 tvg-name="TVN14" tvg-logo="https://live.fanmingming.com/tv/TVN14.png" group-title="🇰🇷韩国精选",TVN14
 http://tvn.obix.tv:1935/TVN/CH14.stream_720p/playlist.m3u8
 #EXTINF:-1 tvg-name="TVN24" tvg-logo="https://live.fanmingming.com/tv/TVN24.png" group-title="🇰🇷韩国精选",TVN24
@@ -995,8 +987,6 @@ https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea
 https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8
 #EXTINF:-1 tvg-name="ABCNEWSLIVE9" tvg-logo="https://live.fanmingming.com/tv/ABCNEWSLIVE9.png" group-title="🇺🇸美国精选",ABCNEWSLIVE9
 https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8
-#EXTINF:-1 tvg-name="ABCTELESHOW" tvg-logo="https://live.fanmingming.com/tv/ABCTELESHOW.png" group-title="🇺🇸美国精选",ABCTELESHOW
-https://live-evg10.tv360.bitel.com.pe/bitel/abctv/playlist.m3u8
 #EXTINF:-1 tvg-name="ABCTV" tvg-logo="https://live.fanmingming.com/tv/ABCTV.png" group-title="🇺🇸美国精选",ABCTV
 https://c.mjh.nz/abc-nsw.m3u8
 #EXTINF:-1 tvg-name="ABCTV" tvg-logo="https://live.fanmingming.com/tv/ABCTV.png" group-title="🇺🇸美国精选",ABCTV
@@ -1114,17 +1104,15 @@ https://streaming.onnethn.com/HBO/playlist.m3u8
 #EXTINF:-1 tvg-name="CUSANOITALIATV" tvg-logo="https://live.fanmingming.com/tv/CUSANOITALIATV.png" group-title="🇺🇸美国精选",CUSANOITALIATV
 https://router.xdevel.com/video0s975363-69/stream/playlist.m3u8
 #EXTINF:-1 tvg-name="DISCOVERYCHANNEL" tvg-logo="https://live.fanmingming.com/tv/DISCOVERYCHANNEL.png" group-title="🇺🇸美国精选",DISCOVERYCHANNEL
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
+http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 #EXTINF:-1 tvg-name="DISCOVERYCHANNEL" tvg-logo="https://live.fanmingming.com/tv/DISCOVERYCHANNEL.png" group-title="🇺🇸美国精选",DISCOVERYCHANNEL
-http://212.5.144.156:8080/discovery/index.m3u8
+http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-name="DISCOVERYCHANNELLATINAMERICA" tvg-logo="https://live.fanmingming.com/tv/DISCOVERYCHANNELLATINAMERICA.png" group-title="🇺🇸美国精选",DISCOVERYCHANNELLATINAMERICA
 http://45.171.64.30:6060/play/a032/index.m3u8
 #EXTINF:-1 tvg-name="DISCOVERYCHANNELLATINAMERICASOUTH" tvg-logo="https://live.fanmingming.com/tv/DISCOVERYCHANNELLATINAMERICASOUTH.png" group-title="🇺🇸美国精选",DISCOVERYCHANNELLATINAMERICASOUTH
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
 #EXTINF:-1 tvg-name="DISCOVERYCHANNELMIDDLEEAST&AFRICA" tvg-logo="https://live.fanmingming.com/tv/DISCOVERYCHANNELMIDDLEEAST&AFRICA.png" group-title="🇺🇸美国精选",DISCOVERYCHANNELMIDDLEEAST&AFRICA
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
-#EXTINF:-1 tvg-name="DISCOVERYCHANNELSOUTHEASTASIA" tvg-logo="https://live.fanmingming.com/tv/DISCOVERYCHANNELSOUTHEASTASIA.png" group-title="🇺🇸美国精选",DISCOVERYCHANNELSOUTHEASTASIA
-http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 #EXTINF:-1 tvg-name="DISCOVERYHOME&HEALTHLATINAMERICA" tvg-logo="https://live.fanmingming.com/tv/DISCOVERYHOME&HEALTHLATINAMERICA.png" group-title="🇺🇸美国精选",DISCOVERYHOME&HEALTHLATINAMERICA
 https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 #EXTINF:-1 tvg-name="DISCOVERYHOME&HEALTHLATINAMERICASOUTH" tvg-logo="https://live.fanmingming.com/tv/DISCOVERYHOME&HEALTHLATINAMERICASOUTH.png" group-title="🇺🇸美国精选",DISCOVERYHOME&HEALTHLATINAMERICASOUTH
@@ -1171,6 +1159,8 @@ http://186.33.57.100:8000/play/a2po/index.m3u8
 http://186.33.57.100:8000/play/a2on/index.m3u8
 #EXTINF:-1 tvg-name="FOXCENTRALNICARAGUA" tvg-logo="https://live.fanmingming.com/tv/FOXCENTRALNICARAGUA.png" group-title="🇺🇸美国精选",FOXCENTRALNICARAGUA
 http://186.33.57.100:8000/play/a2r5/index.m3u8
+#EXTINF:-1 tvg-name="FOXCENTRALPAMANA" tvg-logo="https://live.fanmingming.com/tv/FOXCENTRALPAMANA.png" group-title="🇺🇸美国精选",FOXCENTRALPAMANA
+http://186.33.57.100:8000/play/a2oo/index.m3u8
 #EXTINF:-1 tvg-name="FOXDEPORTES" tvg-logo="https://live.fanmingming.com/tv/FOXDEPORTES.png" group-title="🇺🇸美国精选",FOXDEPORTES
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
 #EXTINF:-1 tvg-name="FOXKBSI" tvg-logo="https://live.fanmingming.com/tv/FOXKBSI.png" group-title="🇺🇸美国精选",FOXKBSI
@@ -1259,6 +1249,8 @@ https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlis
 https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="HALLMARKMOVIES&MORE" tvg-logo="https://live.fanmingming.com/tv/HALLMARKMOVIES&MORE.png" group-title="🇺🇸美国精选",HALLMARKMOVIES&MORE
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
+#EXTINF:-1 tvg-name="HARVESTUSA" tvg-logo="https://live.fanmingming.com/tv/HARVESTUSA.png" group-title="🇺🇸美国精选",HARVESTUSA
+https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="HBO" tvg-logo="https://live.fanmingming.com/tv/HBO.png" group-title="🇺🇸美国精选",HBO
 http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-name="HBO2" tvg-logo="https://live.fanmingming.com/tv/HBO2.png" group-title="🇺🇸美国精选",HBO2
@@ -1271,8 +1263,6 @@ http://45.171.64.30:6060/play/a00i/index.m3u8
 http://185.227.34.179:8080/hbo-3-hd/index.m3u8
 #EXTINF:-1 tvg-name="HBO3" tvg-logo="https://live.fanmingming.com/tv/HBO3.png" group-title="🇺🇸美国精选",HBO3
 http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-name="HBOASIA" tvg-logo="https://live.fanmingming.com/tv/HBOASIA.png" group-title="🇺🇸美国精选",HBOASIA
-http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 #EXTINF:-1 tvg-name="HBOFAMILYLATINAMERICA" tvg-logo="https://live.fanmingming.com/tv/HBOFAMILYLATINAMERICA.png" group-title="🇺🇸美国精选",HBOFAMILYLATINAMERICA
 http://45.171.64.30:6060/play/a00k/index.m3u8
 #EXTINF:-1 tvg-name="HTVCMOVIES" tvg-logo="https://live.fanmingming.com/tv/HTVCMOVIES.png" group-title="🇺🇸美国精选",HTVCMOVIES
@@ -1283,8 +1273,6 @@ http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
 http://212.5.144.156:8080/id/index.m3u8
 #EXTINF:-1 tvg-name="INVESTIGATIONDISCOVERYLATINAMERICASOUTH" tvg-logo="https://live.fanmingming.com/tv/INVESTIGATIONDISCOVERYLATINAMERICASOUTH.png" group-title="🇺🇸美国精选",INVESTIGATIONDISCOVERYLATINAMERICASOUTH
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
-#EXTINF:-1 tvg-name="JALSHAMOVIES" tvg-logo="https://live.fanmingming.com/tv/JALSHAMOVIES.png" group-title="🇺🇸美国精选",JALSHAMOVIES
-https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="KHUSHBOOBANGLA" tvg-logo="https://live.fanmingming.com/tv/KHUSHBOOBANGLA.png" group-title="🇺🇸美国精选",KHUSHBOOBANGLA
 https://cdn.pishow.tv/ott/live/1473/master.m3u8
 #EXTINF:-1 tvg-name="LIKEGECKO)CHROME/120.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",AXNCEE" tvg-logo="https://live.fanmingming.com/tv/LIKEGECKO)CHROME/120.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",AXNCEE.png" group-title="🇺🇸美国精选",LIKEGECKO)CHROME/120.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",AXNCEE
@@ -1367,8 +1355,12 @@ http://103.175.73.12:8080/live/271/271_0.m3u8
 http://103.175.73.12:8080/live/257/257_0.m3u8
 #EXTINF:-1 tvg-name="LIKEGECKO)CHROME/154.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",ZEEACTION" tvg-logo="https://live.fanmingming.com/tv/LIKEGECKO)CHROME/154.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",ZEEACTION.png" group-title="🇺🇸美国精选",LIKEGECKO)CHROME/154.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",ZEEACTION
 http://103.175.73.12:8080/live/270/270_0.m3u8
+#EXTINF:-1 tvg-name="LIKEGECKO)CHROME/155.0.0.0MOBILESAFARI/537.36"GROUPTITLE="MOVIES",CINEMARATON" tvg-logo="https://live.fanmingming.com/tv/LIKEGECKO)CHROME/155.0.0.0MOBILESAFARI/537.36"GROUPTITLE="MOVIES",CINEMARATON.png" group-title="🇺🇸美国精选",LIKEGECKO)CHROME/155.0.0.0MOBILESAFARI/537.36"GROUPTITLE="MOVIES",CINEMARATON
+https://dokagents.site/live/cinemaraton/mono.m3u8
 #EXTINF:-1 tvg-name="LIKEGECKO)CHROME/155.0.0.0SAFARI/537.36EDG/155.0.0.0"GROUPTITLE="NEWS",ANTENA3CNN" tvg-logo="https://live.fanmingming.com/tv/LIKEGECKO)CHROME/155.0.0.0SAFARI/537.36EDG/155.0.0.0"GROUPTITLE="NEWS",ANTENA3CNN.png" group-title="🇺🇸美国精选",LIKEGECKO)CHROME/155.0.0.0SAFARI/537.36EDG/155.0.0.0"GROUPTITLE="NEWS",ANTENA3CNN
 https://live3vox.antenaplay.ro/a3free/a3free.m3u8
+#EXTINF:-1 tvg-name="LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="COMEDY;MOVIES",VIASATKINOCOMEDY" tvg-logo="https://live.fanmingming.com/tv/LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="COMEDY;MOVIES",VIASATKINOCOMEDY.png" group-title="🇺🇸美国精选",LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="COMEDY;MOVIES",VIASATKINOCOMEDY
+http://138.201.201.47/playlist.php?id=viasat_comedy
 #EXTINF:-1 tvg-name="LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",AXNBLACK" tvg-logo="https://live.fanmingming.com/tv/LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",AXNBLACK.png" group-title="🇺🇸美国精选",LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",AXNBLACK
 http://46.244.99.71:8181/stream/35/index.m3u8
 #EXTINF:-1 tvg-name="LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",TELECINECULT" tvg-logo="https://live.fanmingming.com/tv/LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",TELECINECULT.png" group-title="🇺🇸美国精选",LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",TELECINECULT
@@ -1379,6 +1371,12 @@ http://45.185.15.154:9080/stream/63/index.m3u8
 http://45.185.15.154:9080/stream/28/index.m3u8
 #EXTINF:-1 tvg-name="LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",TELECINETOUCH" tvg-logo="https://live.fanmingming.com/tv/LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",TELECINETOUCH.png" group-title="🇺🇸美国精选",LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",TELECINETOUCH
 http://45.185.15.154:9080/stream/29/index.m3u8
+#EXTINF:-1 tvg-name="LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",VIASATKINO" tvg-logo="https://live.fanmingming.com/tv/LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",VIASATKINO.png" group-title="🇺🇸美国精选",LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",VIASATKINO
+http://138.201.201.47/playlist.php?id=viasat_kino
+#EXTINF:-1 tvg-name="LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",VIASATKINOACTION" tvg-logo="https://live.fanmingming.com/tv/LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",VIASATKINOACTION.png" group-title="🇺🇸美国精选",LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",VIASATKINOACTION
+http://138.201.201.47/playlist.php?id=viasat_action
+#EXTINF:-1 tvg-name="LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",VIASATKINOWORLD" tvg-logo="https://live.fanmingming.com/tv/LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",VIASATKINOWORLD.png" group-title="🇺🇸美国精选",LIKEGECKO)CHROME/156.0.0.0SAFARI/537.36"GROUPTITLE="MOVIES",VIASATKINOWORLD
+http://138.201.201.47/playlist.php?id=viasat_world
 #EXTINF:-1 tvg-name="LIKEGECKO)CHROME/158.0.0.0MOBILESAFARI/537.36"GROUPTITLE="COMEDY",HBOPOPLATINAMERICA" tvg-logo="https://live.fanmingming.com/tv/LIKEGECKO)CHROME/158.0.0.0MOBILESAFARI/537.36"GROUPTITLE="COMEDY",HBOPOPLATINAMERICA.png" group-title="🇺🇸美国精选",LIKEGECKO)CHROME/158.0.0.0MOBILESAFARI/537.36"GROUPTITLE="COMEDY",HBOPOPLATINAMERICA
 https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
 #EXTINF:-1 tvg-name="LIKEGECKO)CHROME/158.0.0.0MOBILESAFARI/537.36"GROUPTITLE="FAMILY",HBOFAMILYLATINAMERICA" tvg-logo="https://live.fanmingming.com/tv/LIKEGECKO)CHROME/158.0.0.0MOBILESAFARI/537.36"GROUPTITLE="FAMILY",HBOFAMILYLATINAMERICA.png" group-title="🇺🇸美国精选",LIKEGECKO)CHROME/158.0.0.0MOBILESAFARI/537.36"GROUPTITLE="FAMILY",HBOFAMILYLATINAMERICA
@@ -1548,7 +1546,7 @@ https://bild-und-ton.stream/snj-de/snj-de.smil/.m3u8
 #EXTINF:-1 tvg-name="SONYMOVIES" tvg-logo="https://live.fanmingming.com/tv/SONYMOVIES.png" group-title="🇺🇸美国精选",SONYMOVIES
 https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
 #EXTINF:-1 tvg-name="SONYMOVIESLATINAMERICA" tvg-logo="https://live.fanmingming.com/tv/SONYMOVIESLATINAMERICA.png" group-title="🇺🇸美国精选",SONYMOVIESLATINAMERICA
-http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
+https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 #EXTINF:-1 tvg-name="STARMAAMOVIES" tvg-logo="https://live.fanmingming.com/tv/STARMAAMOVIES.png" group-title="🇺🇸美国精选",STARMAAMOVIES
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-name="STARTREKMOVIES" tvg-logo="https://live.fanmingming.com/tv/STARTREKMOVIES.png" group-title="🇺🇸美国精选",STARTREKMOVIES
